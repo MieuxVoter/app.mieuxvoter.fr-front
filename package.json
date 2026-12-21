@@ -36,7 +36,7 @@
 		"logrocket": "^5.0.1",
 		"next": "^16.4.5",
 		"next-i18next": "^15.4.3",
-		"papaparse": "^5.5.1",
+		"papaparse": "^5.7.1",
 		"qrcode": "^1.5.4",
 		"react": "^18.2.0",
 		"react-bootstrap": "^2.10.9",
