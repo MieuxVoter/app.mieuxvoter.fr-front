@@ -1,1 +1,16 @@
-{}
+{
+    "email.hello": "Hej! 🙂",
+    "email.invite.subject": "[Inbjudan att rösta] \"{{question}}\"",
+    "email.invite.happy": "Vi är glada att kunna skicka det här mejlet! Du kan rösta med majoritetsbedömning.",
+    "email.invite.why": "Du får det här mejlet eftersom din e-postadress angavs för att delta i omröstningen om:",
+    "email.invite.linkVote": "Länken till omröstningen är följande:",
+    "email.invite.linkResult": "Länken till resultatet när det är tillgängligt är följande:",
+    "email.invite.bye": "Hej då",
+    "email.admin.subject": "Hantera din omröstning",
+    "email.admin.happy": "Vi är glada att kunna skicka det här mejlet! Du har skapat en omröstning med majoritetsbedömning.",
+    "email.admin.why": "Du får det här mejlet eftersom du bad oss skicka administratörslänken",
+    "email.admin.linkAdmin": "Med administratörslänken nedan kan du hantera din omröstning.",
+    "email.bye": "Hej då",
+    "email.copyLink": "Om det inte fungerar kan du kopiera och klistra in följande länk i webbläsaren:",
+    "email.about-mj": "Behöver du mer information?"
+}
